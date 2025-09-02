@@ -13,7 +13,7 @@
 
 ## About
 
-**Vintify** è un marketplace open source ispirato a Vinted, che consente agli utenti di compravendere articoli di seconda mano con un’interfaccia React e una solida API backend sviluppata in Laravel.
+**SecondHand** è un marketplace open source ispirato a Vinted, che consente agli utenti di compravendere articoli di seconda mano con un’interfaccia React e una solida API backend sviluppata in Laravel.
 
 ### Tecnologie principali
 - Backend: Laravel (PHP)
